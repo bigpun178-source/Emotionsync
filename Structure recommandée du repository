@@ -1,0 +1,14 @@
+video-call-emotion-analysis/
+├── backend/
+│   ├── signaling/          # Serveur de signalisation WebRTC
+│   │   ├── package.json
+│   │   └── server.js
+│   └── ai/                 # API d'analyse d'émotions
+│       ├── requirements.txt
+│       └── app.py
+├── apps/
+│   └── mobile/             # Application Expo
+│       ├── package.json
+│       └── App.js
+├── .gitignore
+└── README.md
